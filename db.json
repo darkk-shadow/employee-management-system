@@ -1,0 +1,33 @@
+{
+  "employee": [
+    {
+      "name": "Venkatesh",
+      "email": "venkat@gmail.com",
+      "dept": "Sales",
+      "salary": "23300",
+      "id": "j0Yt05RPGEY"
+    },
+    {
+      "name": "Robin",
+      "email": "robin@gmail.com",
+      "dept": "Software Engineer",
+      "salary": "677788",
+      "id": "Ab7pbpuwfzk"
+    },
+    {
+      "name": "Bobby",
+      "email": "bobby@gmail.com",
+      "dept": "Frontend Developer",
+      "salary": "1455432",
+      "id": "9oGe8EeDgb4"
+    },
+    {
+      "name": "",
+      "email": "",
+      "dept": "",
+      "salary": "",
+      "id": "rE-iMu3XOQM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,457 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #f4f7fb;
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.loginPage {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+
+  background: #ffffff;
+
+  overflow: hidden;
+}
+
+/* =========================================
+   LEFT SIDE
+========================================= */
+
+.loginPage .left {
+  width: 55%;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:linear-gradient(135deg, #071b3a 0%, #0b3972 45%, #087ca7 100%);
+}
+
+/* Big gradient circle */
+
+.loginPage .left::before {
+  content: "";
+  position: absolute;
+  width: 650px;
+  height: 650px;
+  border-radius: 50%;
+  background: linear-gradient(
+    135deg,
+    rgba(0, 212, 255, 0.25),
+    rgba(90, 80, 255, 0.08)
+  );
+
+  top: -250px;
+  right: -200px;
+
+  filter: blur(2px);
+}
+
+/* Bottom circle */
+
+.loginPage .left::after {
+  content: "";
+
+  position: absolute;
+
+  width: 500px;
+  height: 500px;
+
+  border-radius: 50%;
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  bottom: -250px;
+  left: -200px;
+
+  box-shadow:
+    0 0 0 60px rgba(255, 255, 255, 0.025),
+    0 0 0 120px rgba(255, 255, 255, 0.02);
+}
+
+/* =========================================
+   RIGHT SIDE
+========================================= */
+
+.loginPage .right {
+  width: 45%;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  padding: 60px 7vw;
+
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(66, 133, 244, 0.06),
+      transparent 35%
+    ),
+    #ffffff;
+}
+
+/* =========================================
+   HEADING
+========================================= */
+
+.loginPage .right h1 {
+  color: #101828;
+
+  font-size: 38px;
+  font-weight: 800;
+
+  letter-spacing: -1.5px;
+
+  margin-bottom: 10px;
+}
+
+.loginPage .right > p {
+  color: #667085;
+
+  font-size: 14px;
+  line-height: 1.7;
+
+  margin-bottom: 35px;
+
+  max-width: 430px;
+}
+
+/* =========================================
+   FORM
+========================================= */
+
+.loginPage form {
+  width: 100%;
+  max-width: 440px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================================
+   LABEL
+========================================= */
+
+.loginPage form label {
+  color: #344054;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  margin-bottom: 8px;
+}
+
+/* =========================================
+   INPUT
+========================================= */
+
+.loginPage form input {
+  width: 100%;
+  height: 54px;
+
+  padding: 0 17px;
+
+  border: 1.5px solid #e1e5eb;
+  border-radius: 12px;
+
+  outline: none;
+
+  background: #f9fafb;
+
+  color: #101828;
+
+  font-family: inherit;
+  font-size: 14px;
+
+  margin-bottom: 22px;
+
+  transition: all 0.25s ease;
+}
+
+/* Placeholder */
+
+.loginPage form input::placeholder {
+  color: #98a2b3;
+}
+
+/* Hover */
+
+.loginPage form input:hover {
+  background: #ffffff;
+
+  border-color: #b9c4d2;
+}
+
+
+
+/* Focus */
+
+.loginPage form input:focus {
+  background: #ffffff;
+
+  border-color: #1677ff;
+
+  box-shadow:
+    0 0 0 4px rgba(22, 119, 255, 0.1),
+    0 4px 15px rgba(22, 119, 255, 0.05);
+
+  transform: translateY(-1px);
+}
+
+/* =========================================
+   LOGIN BUTTON
+========================================= */
+
+.loginPage form button {
+  position: relative;
+
+  width: 100%;
+  height: 54px;
+
+  border: none;
+  border-radius: 12px;
+
+  margin-top: 5px;
+
+  background: linear-gradient(135deg, #155eef, #0066ff, #635bff);
+
+  color: #ffffff;
+
+  font-family: inherit;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  letter-spacing: 0.2px;
+
+  cursor: pointer;
+
+  overflow: hidden;
+
+  box-shadow: 0 10px 25px rgba(21, 94, 239, 0.25);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+/* Shine effect */
+
+.loginPage form button::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: -100%;
+
+  width: 70%;
+  height: 100%;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.25),
+    transparent
+  );
+
+  transform: skewX(-20deg);
+
+  transition: left 0.6s ease;
+}
+
+.loginPage form button:hover::before {
+  left: 140%;
+}
+
+/* Hover */
+
+.loginPage form button:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 14px 30px rgba(21, 94, 239, 0.32);
+}
+
+/* Click */
+
+.loginPage form button:active {
+  transform: translateY(0);
+
+  box-shadow: 0 7px 15px rgba(21, 94, 239, 0.2);
+}
+
+/* =========================================
+   LEFT SIDE DECORATION
+========================================= */
+
+/*
+   These decorative elements are optional.
+   They work even without adding JSX.
+*/
+
+.loginPage .left {
+  isolation: isolate;
+}
+
+.loginPage .left .content {
+  position: relative;
+
+  z-index: 5;
+
+  color: white;
+
+  max-width: 480px;
+
+  padding: 40px;
+}
+
+.loginPage .left .content h2 {
+  font-size: 44px;
+  line-height: 1.1;
+
+  font-weight: 800;
+
+  letter-spacing: -1.5px;
+
+  margin-bottom: 20px;
+}
+
+.loginPage .left .content p {
+  color: rgba(255, 255, 255, 0.75);
+
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+  .loginPage .left {
+    width: 45%;
+  }
+
+  .loginPage .right {
+    width: 55%;
+
+    padding: 50px;
+  }
+
+  .loginPage .right h1 {
+    font-size: 32px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 768px) {
+  .loginPage {
+    min-height: 100vh;
+
+    background: linear-gradient(135deg, #f5f8ff, #ffffff);
+  }
+
+  .loginPage .left {
+    display: none;
+  }
+
+  .loginPage .right {
+    width: 100%;
+    min-height: 100vh;
+
+    padding: 35px 25px;
+
+    align-items: center;
+
+    background: transparent;
+  }
+
+  .loginPage .right h1 {
+    width: 100%;
+    max-width: 440px;
+
+    font-size: 32px;
+  }
+
+  .loginPage .right > p {
+    width: 100%;
+    max-width: 440px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .loginPage .right {
+    padding: 25px 20px;
+  }
+
+  .loginPage .right h1 {
+    font-size: 28px;
+
+    letter-spacing: -1px;
+  }
+
+  .loginPage .right > p {
+    font-size: 13px;
+
+    margin-bottom: 28px;
+  }
+
+  .loginPage form input {
+    height: 52px;
+
+    border-radius: 10px;
+
+    margin-bottom: 18px;
+  }
+
+  .loginPage form button {
+    height: 52px;
+
+    border-radius: 10px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.loginPage form button:focus-visible {
+  outline: 3px solid rgba(21, 94, 239, 0.25);
+
+  outline-offset: 3px;
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

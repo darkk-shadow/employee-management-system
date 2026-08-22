@@ -1,0 +1,434 @@
+
+.empListPage {
+    min-height: 100vh;
+    padding: 40px 5%;
+    font-family: "Inter", sans-serif;
+    background:
+        radial-gradient(circle at top right,
+            rgba(99, 91, 255, 0.08),
+            transparent 30%),
+        #f5f7fb;
+    color: #101828;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.empListHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 30px;
+}
+
+.empListHeader h1 {
+    margin: 0;
+
+    font-size: 30px;
+    font-weight: 800;
+
+    letter-spacing: -0.8px;
+
+    color: #101828;
+}
+
+.empListHeader p {
+    margin-top: 7px;
+
+    color: #667085;
+
+    font-size: 14px;
+}
+
+/* =========================================
+   SEARCH AREA
+========================================= */
+
+.empListTools {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 20px;
+
+    margin-bottom: 20px;
+}
+
+.searchBox {
+    position: relative;
+
+    width: 320px;
+}
+
+.searchBox input {
+    width: 100%;
+    height: 46px;
+
+    padding: 0 16px 0 43px;
+
+    border: 1px solid #dfe3e8;
+    border-radius: 10px;
+
+    outline: none;
+
+    background: #ffffff;
+
+    color: #101828;
+
+    font-family: inherit;
+    font-size: 14px;
+
+    box-shadow: 0 2px 5px rgba(16, 24, 40, 0.03);
+
+    transition: all 0.2s ease;
+}
+
+.searchBox::before {
+    content: "⌕";
+
+    position: absolute;
+
+    left: 15px;
+    top: 50%;
+
+    transform: translateY(-52%);
+
+    color: #98a2b3;
+
+    font-size: 20px;
+
+    z-index: 2;
+}
+
+.searchBox input::placeholder {
+    color: #98a2b3;
+}
+
+.searchBox input:hover {
+    border-color: #b8c1cc;
+}
+
+.searchBox input:focus {
+    border-color: #5b8def;
+
+    box-shadow: 0 0 0 3px rgba(91, 141, 239, 0.1);
+}
+
+/* =========================================
+   ADD EMPLOYEE BUTTON
+========================================= */
+
+.addEmployeeBtn {
+    height: 46px;
+
+    padding: 0 20px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: linear-gradient(135deg, #155eef, #635bff);
+
+    color: #ffffff;
+
+    font-family: inherit;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-shadow: 0 6px 16px rgba(21, 94, 239, 0.2);
+
+    transition: all 0.2s ease;
+}
+
+.addEmployeeBtn:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 9px 22px rgba(21, 94, 239, 0.28);
+}
+
+/* =========================================
+   TABLE CARD
+========================================= */
+
+.tableContainer {
+    width: 100%;
+
+    background: #ffffff;
+
+    border: 1px solid #eaecf0;
+
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    box-shadow: 0 8px 30px rgba(16, 24, 40, 0.05);
+}
+
+/* =========================================
+   TABLE
+========================================= */
+
+.empTable {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    font-size: 14px;
+}
+
+/* =========================================
+   TABLE HEADER
+========================================= */
+
+.empTable thead {
+    background: #f8fafc;
+}
+
+.empTable th {
+    padding: 17px 20px;
+
+    text-align: left;
+
+    color: #667085;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.6px;
+
+    border-bottom: 1px solid #eaecf0;
+
+    white-space: nowrap;
+}
+
+/* =========================================
+   TABLE BODY
+========================================= */
+
+.empTable td {
+    padding: 17px 20px;
+
+    color: #344054;
+
+    border-bottom: 1px solid #f0f2f5;
+
+    white-space: nowrap;
+}
+
+.empTable tbody tr {
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.empTable tbody tr:hover {
+    background: #f8faff;
+}
+
+/* Remove last border */
+
+.empTable tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* =========================================
+   EMPLOYEE ID
+========================================= */
+
+.empTable td:first-child {
+    color: #667085;
+
+    font-weight: 600;
+
+    font-size: 13px;
+}
+
+/* =========================================
+   EMPLOYEE NAME
+========================================= */
+
+.empTable td:nth-child(2) {
+    color: #101828;
+
+    font-weight: 600;
+}
+
+/* =========================================
+   EMAIL
+========================================= */
+
+.empTable td:nth-child(3) {
+    color: #667085;
+}
+
+/* =========================================
+   SALARY
+========================================= */
+
+.empTable td:nth-child(4) {
+    color: #039855;
+
+    font-weight: 600;
+}
+
+/* =========================================
+   DEPARTMENT BADGE
+========================================= */
+
+.empTable td:nth-child(5) {
+    color: #344054;
+}
+
+.empTable td:nth-child(5)::first-letter {
+    text-transform: uppercase;
+}
+
+/* =========================================
+   ACTION BUTTONS
+========================================= */
+
+.empTable button {
+    height: 34px;
+
+    padding: 0 13px;
+
+    border-radius: 7px;
+
+    font-family: inherit;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+/* Edit */
+
+.empTable td:nth-child(6) button {
+    border: 1px solid #c7d7fe;
+
+    background: #eff4ff;
+
+    color: #175cd3;
+}
+
+.empTable td:nth-child(6) button:hover {
+    background: #dbe8ff;
+
+    border-color: #9eb7f5;
+
+    transform: translateY(-1px);
+}
+
+/* Delete */
+
+.empTable td:nth-child(7) button {
+    border: 1px solid #fecdca;
+
+    background: #fff5f4;
+
+    color: #d92d20;
+}
+
+.empTable td:nth-child(7) button:hover {
+    background: #fee4e2;
+
+    border-color: #fda29b;
+
+    transform: translateY(-1px);
+}
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+
+.emptyState {
+    padding: 60px 20px;
+
+    text-align: center;
+
+    color: #98a2b3;
+
+    font-size: 14px;
+}
+
+/* =========================================
+   RESPONSIVE TABLE
+========================================= */
+
+.tableContainer {
+    overflow-x: auto;
+}
+
+@media (max-width: 900px) {
+    .empListPage {
+        padding: 30px 25px;
+    }
+
+    .empListHeader h1 {
+        font-size: 26px;
+    }
+
+    .searchBox {
+        width: 280px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+    .empListPage {
+        padding: 25px 15px;
+    }
+
+    .empListHeader {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        margin-bottom: 25px;
+    }
+
+    .empListHeader h1 {
+        font-size: 24px;
+    }
+
+    .empListTools {
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+    .searchBox {
+        width: 100%;
+    }
+
+    .addEmployeeBtn {
+        width: 100%;
+    }
+
+    .tableContainer {
+        border-radius: 12px;
+    }
+
+    .empTable {
+        min-width: 850px;
+    }
+
+    .empTable th,
+    .empTable td {
+        padding: 14px 16px;
+    }
+}

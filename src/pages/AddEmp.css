@@ -1,0 +1,314 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+/* =========================================
+   ADD EMPLOYEE PAGE
+========================================= */
+
+.addPage {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+  font-family: "Inter", sans-serif;
+  background:
+    radial-gradient(
+      circle at 10% 10%,
+      rgba(99, 91, 255, 0.12),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 90% 90%,
+      rgba(21, 94, 239, 0.1),
+      transparent 30%
+    ),
+    linear-gradient(
+      135deg,
+      #f5f8ff,
+      #ffffff
+    );
+}
+
+/* =========================================
+   FORM CARD
+========================================= */
+
+.addPage .inner {
+  width: 100%;
+  max-width: 600px;
+
+  padding: 42px 45px;
+
+  background: rgba(255, 255, 255, 0.95);
+
+  border: 1px solid rgba(255, 255, 255, 0.8);
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 25px 60px rgba(16, 24, 40, 0.08),
+    0 5px 15px rgba(16, 24, 40, 0.04);
+
+  backdrop-filter: blur(15px);
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.addPage .inner h1 {
+  margin: 0 0 8px;
+
+  color: #101828;
+
+  font-size: 30px;
+  font-weight: 800;
+
+  letter-spacing: -0.8px;
+}
+
+.addPage .inner h1::after {
+  content: "Add a new employee to your organization";
+
+  display: block;
+
+  margin-top: 8px;
+
+  color: #667085;
+
+  font-size: 13px;
+  font-weight: 400;
+
+  letter-spacing: 0;
+
+  line-height: 1.6;
+}
+
+/* =========================================
+   FORM
+========================================= */
+
+.addPage form {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  margin-top: 32px;
+}
+
+/* =========================================
+   LABEL
+========================================= */
+
+.addPage form label {
+  margin-bottom: 8px;
+
+  color: #344054;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  text-transform: capitalize;
+}
+
+/* =========================================
+   INPUT
+========================================= */
+
+.addPage form input {
+  width: 100%;
+  height: 52px;
+
+  padding: 0 16px;
+
+  margin-bottom: 21px;
+
+  border: 1.5px solid #e1e5eb;
+
+  border-radius: 10px;
+
+  outline: none;
+
+  background: #f9fafb;
+
+  color: #101828;
+
+  font-family: inherit;
+  font-size: 14px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+/* Placeholder */
+
+.addPage form input::placeholder {
+  color: #98a2b3;
+}
+
+/* Hover */
+
+.addPage form input:hover {
+  border-color: #b8c1cc;
+
+  background: #ffffff;
+}
+
+/* Focus */
+
+.addPage form input:focus {
+  border-color: #2864e8;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 0 0 4px rgba(40, 100, 232, 0.1),
+    0 5px 15px rgba(40, 100, 232, 0.04);
+
+  transform: translateY(-1px);
+}
+
+/* =========================================
+   NUMBER INPUT
+========================================= */
+
+.addPage form input[type="number"] {
+  appearance: textfield;
+}
+
+.addPage form input[type="number"]::-webkit-inner-spin-button,
+.addPage form input[type="number"]::-webkit-outer-spin-button {
+  opacity: 0.5;
+}
+
+/* =========================================
+   SUBMIT BUTTON
+========================================= */
+
+.addPage form button {
+  position: relative;
+
+  width: 100%;
+  height: 52px;
+
+  margin-top: 7px;
+
+  border: none;
+  border-radius: 10px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #155eef,
+      #2864e8,
+      #635bff
+    );
+
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  overflow: hidden;
+  box-shadow:0 10px 24px rgba(21, 94, 239, 0.22);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.addPage form button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 70%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.25),
+    transparent
+  );
+  transform: skewX(-20deg);
+  transition: left 0.6s ease;
+}
+.addPage form button:hover::before {
+  left: 140%;
+}
+
+.addPage form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(21, 94, 239, 0.3);
+}
+
+.addPage form button:active {
+  transform: translateY(0);
+
+  box-shadow:
+    0 6px 15px rgba(21, 94, 239, 0.2);
+}
+
+.addPage form button:focus-visible {
+  outline: 3px solid rgba(21, 94, 239, 0.2);
+
+  outline-offset: 3px;
+}
+
+@media (max-width: 650px) {
+
+  .addPage {
+    padding: 25px 15px;
+    align-items: flex-start;
+  }
+
+  .addPage .inner {
+    margin-top: 20px;
+    padding: 30px 25px;
+    border-radius: 16px;
+  }
+  .addPage .inner h1 {
+    font-size: 26px;
+  }
+ .addPage form {
+    margin-top: 27px;
+  }
+
+  .addPage form input {
+    height: 50px;
+  }
+
+  .addPage form button {
+    height: 50px;
+  }
+}
+
+
+@media (max-width: 400px) {
+  .addPage {
+    padding: 15px 10px;
+  }
+  .addPage .inner {
+    padding: 25px 20px;
+  }
+  .addPage .inner h1 {
+    font-size: 24px;
+  }
+  .addPage .inner h1::after {
+    font-size: 12px;
+  }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  .addPage form input,
+  .addPage form button {
+    transition: none;
+  }
+}
