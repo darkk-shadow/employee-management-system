@@ -1,16 +1,123 @@
-# React + Vite
+# Employee Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive **Employee Management System** built using **React.js, Vite, Axios, and JSON Server**.
 
-Currently, two official plugins are available:
+This project allows users to manage employee records with basic CRUD operations and search functionality.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+* Add new employees
+* View all employees
+* Edit employee details
+* Delete employees
+* Search employees by name
+* Responsive employee table
+* REST API integration using Axios
+* Data storage using JSON Server
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Technologies Used
 
-## Expanding the ESLint configuration
+* React.js
+* Vite
+* JavaScript
+* HTML5
+* CSS3
+* Axios
+* React Router DOM
+* JSON Server
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📂 Project Structure
+
+```text
+employee-management-system/
+│
+├── src/
+│   ├── components/
+│   │   ├── AddEmp.jsx
+│   │   ├── EditEmp.jsx
+│   │   └── EmpList.jsx
+│   │
+│   ├── service/
+│   │   └── empService.js
+│   │
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── CSS files
+│
+├── db.json
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/employee-management-system.git
+```
+
+Go to the project folder:
+
+```bash
+cd employee-management-system
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+## ▶️ Run the Project
+
+### Start JSON Server
+
+```bash
+json-server --watch db.json --port 3000
+```
+
+### Start React
+
+Open another terminal and run:
+
+```bash
+npm run dev
+```
+
+The application will be available at:
+
+```text
+http://localhost:5173
+```
+
+## 🔄 CRUD Operations
+
+| Operation | Method | Description              |
+| --------- | ------ | ------------------------ |
+| Create    | POST   | Add a new employee       |
+| Read      | GET    | Display employees        |
+| Update    | PUT    | Edit employee details    |
+| Delete    | DELETE | Remove an employee       |
+| Search    | Filter | Search employees by name |
+
+## 📸 Application
+
+The application provides an employee dashboard where users can:
+
+1. View employee details
+2. Search employees
+3. Add employees
+4. Edit employee information
+5. Delete employee records
+
+## 🎯 Purpose
+
+This project was created to practice **React fundamentals, component-based development, API integration, CRUD operations, React Router, state management, and frontend development**.
+
+## 👨‍💻 Author
+
+**Balaji**
+
+Java Full Stack Developer | React | Java | Spring Boot | SQL
